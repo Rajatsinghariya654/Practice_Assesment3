@@ -1,0 +1,287 @@
+:root{
+    --bg-light-pure:#f8f9fa;
+    --border-clean:#e9ecef;
+    --color-accent-purple:#6f42c1;
+    --color-accent-orange:#fd7e14;
+    --color-primary:#0d6efd;
+}
+
+/* Base fonts */
+body{
+    margin:0;
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f3f4f6;
+    color: #111827;
+}
+.font-jakarta{font-family: 'Poppins', Arial, sans-serif;}
+.font-space{font-family: 'Space Grotesk', Arial, sans-serif;}
+.font-monospace{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', 'Courier New', monospace;}
+
+/* Utility to prevent text selection when desired (vendor prefixes added) */
+.no-select{
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Cards */
+.premium-minimal-card{
+    background: #fff;
+    border: 1px solid var(--border-clean);
+    border-radius: 0.75rem;
+    box-shadow: 0 6px 18px rgba(12,18,35,0.06);
+}
+
+/* Danger Room specific */
+.btn-upgrade-action{
+    background: #111827;
+    color: #fff;
+    border-radius: .75rem;
+    border: none;
+    padding: .75rem 1rem;
+    font-weight: 700;
+}
+.btn-upgrade-action:hover{opacity:.95}
+
+.terminal-feed{
+    background: #041024;
+    color: #38bdf8;
+    padding: 1rem;
+    border-radius: .5rem;
+    overflow-y: auto;
+}
+
+.hero-class-badge{display:inline-block;padding:.25rem .6rem;border-radius:.35rem;font-weight:700;font-size:.75rem}
+.badge-tech{background:#e6f0ff;color:var(--color-primary)}
+.badge-mystic{background:#f3eaff;color:var(--color-accent-purple)}
+.badge-science{background:#eefaf1;color:#0f5132}
+.badge-cosmic{background:#fff4e6;color:var(--color-accent-orange)}
+
+/* Small helpers */
+.card-render-grid{margin:0 -0.5rem}
+.hero-name-heading{font-size:1rem;line-height:1.1}
+
+/* Ensure form select and controls look consistent */
+select.form-select{background:var(--bg-light-pure);border:1px solid var(--border-clean);padding:.6rem .75rem}
+
+/* Responsive tweaks */
+@media (max-width: 768px){
+    .premium-minimal-card{padding:.75rem}
+}
+
+/* End of file */
+
+/* ==========================================================================
+   THEME ROOTS & VARIABLES (Fixed Theme Swapping Architecture)
+   ========================================================================== */
+:root {
+    --bg-light-pure: #f8fafc;
+    --bg-surface-clean: #ffffff;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --color-accent-blue: #0066ff;
+    --color-accent-purple: #7c3aed;
+    --color-accent-orange: #ea580c;
+    --color-accent-pink: #ffffff;
+    --color-soft-gray: #f1f5f9;
+    --color-accent-badge: #098fe8;
+    --border-clean: #e2e8f0;
+    --smooth-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+
+body {
+    background-color: var(--bg-light-pure);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-space { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
+.font-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+/* Navbar Structural Layout Configuration */
+.modern-navbar {
+    background: var(--bg-surface-clean);
+    border: 1px solid var(--border-clean);
+    border-radius: 16px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ==========================================================================
+   PREMIUM HOVER LINK ANIMATIONS (No Black Borders / Soft Hover Effects)
+   ========================================================================== */
+.nav-premium-link {
+    color: var(--text-secondary) !important;
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    position: relative;
+    display: inline-block;
+    padding: 6px 10px;
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: transparent !important;
+    transition: color 0.25s ease-in-out, transform 0.2s ease;
+}
+
+.nav-premium-link:hover {
+    color: var(--color-accent-blue) !important;
+    transform: translateY(-1px);
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+}
+
+.nav-premium-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 10px;
+    background-color: var(--color-accent-blue);
+    transition: width 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-premium-link:hover::after {
+    width: calc(100% - 20px);
+}
+
+.gold-hover-link {
+    color: var(--color-accent-blue) !important; /* Default me blue dikhega (ya jo color aap chahein) */
+    text-decoration: none !important;
+    transition: color 0.25s ease-in-out, transform 0.2s ease;
+}
+
+.gold-hover-link:hover {
+    color: #09e4e8 !important; /* Hover karne par premium Yellow/Golden */
+    transform: translateY(-1px);
+}
+/*BRAND LOGO CUSTOM STYLES */
+.brand-logo-frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: auto; 
+    height: 48px; 
+    overflow: visible;
+    margin-right: 0px !important;
+}
+
+.header-brand-img {
+    width: 170px;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* Upgrade Button Layout Elements */
+.btn-upgrade-action {
+    background: #3782c5 !important;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-family: 'Space Grotesk', sans-serif;
+    transition: var(--smooth-transition);
+}
+.btn-upgrade-action:hover {
+    background: #163ba3 !important;
+    transform: translateY(-1px);
+}
+
+/* Premium Minimal Cards Architecture */
+.premium-minimal-card {
+    background: var(--bg-surface-clean) !important;
+    border: 1px solid var(--border-clean) !important;
+    border-radius: 16px;
+    color: var(--text-primary) !important;
+    transition: var(--smooth-transition);
+}
+.premium-minimal-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px -8px rgba(0,0,0,0.08);
+}
+
+.hud-tag {
+    display: flex;
+    align-items: center;
+    padding: 6px 12px;
+    background: var(--bg-light-pure);
+    border: 1px solid var(--border-clean);
+    border-radius: 8px;
+    font-size: 0.75rem;
+}
+.tag-lbl { font-weight: 600; color: var(--text-secondary); margin-right: 6px; }
+.tag-val { font-weight: 700; color: var(--text-primary); }
+
+.gold-icon { color: #eab308; }
+.cyan-icon { color: #06b6d4; }
+
+.btn-outline-primary {
+    border: 1px solid var(--border-clean) !important;
+    color: var(--text-primary) !important;
+    background: transparent !important;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: var(--smooth-transition);
+}
+.btn-outline-primary:hover {
+    background: var(--color-accent-blue) !important;
+    border-color: var(--color-accent-blue) !important;
+    color: #ffffff !important;
+}
+
+.hero-class-badge { font-size: 0.65rem; font-weight: 700; padding: 4px 8px; border-radius: 4px; }
+.badge-tech { background: rgba(0,102,255,0.06); color: var(--color-accent-blue); }
+.badge-mystic { background: rgba(124,58,237,0.06); color: var(--color-accent-purple); }
+.badge-science { background: rgba(234,88,12,0.06); color: var(--color-accent-orange); }
+.badge-cosmic { background: rgba(71,85,105,0.06); color: var(--text-secondary); }
+.badge-physical { background: rgba(141, 209, 240, 0.561); color: var(--color-accent-badge); }
+.badge-locked { background: #e2e8f0; color: var(--text-secondary); font-size: 0.65rem; padding: 4px 8px; border-radius: 4px; }
+
+/* Non-Interactive List Items */
+.list-group-item {
+    cursor: default !important;
+    background: var(--bg-surface-clean) !important;
+    border-color: var(--border-clean) !important;
+    color: var(--text-primary) !important;
+    transition: none !important;
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+}
+
+.list-group-item:hover {
+    background: var(--bg-surface-clean) !important;
+    cursor: default !important;
+}
+
+.list-group-item:active,
+.list-group-item:focus {
+    background: var(--bg-surface-clean) !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Responsive Media Query Layouts */
+@media (max-width: 768px) {
+    .header-left-wrapper {
+        max-width: 100%;
+        justify-content: center;
+        width: 100%;
+    }
+    .brand-logo-frame {
+        height: 38px;
+        margin-right: 14px;
+    }
+    .header-brand-img {
+        width: 100px;
+        height: 100px;
+    }
+}
